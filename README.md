@@ -1,38 +1,69 @@
-# travissportfolio
+Traviss Galvano — Portfólio Institucional
 
-Portfolio website para Traviss - Empresa especializada em processos galvânicos e acabamentos metálicos.
+Este repositório contém o desenvolvimento do site institucional/portfólio da empresa Traviss Galvano, especializada em galvanoplastia e tratamento de superfícies.
 
-## 🚀 Tecnologias
+🔗 Site:
+https://www.travissportfolio.online/
 
-- React
-- Vite
-- Tailwind CSS
-- Framer Motion
-- React Router
+📌 Sobre o projeto
 
-## 📁 Estrutura
+O objetivo do projeto foi criar um site profissional, claro e confiável, que apresentasse os processos industriais da empresa, reforçasse a credibilidade da marca e servisse como vitrine digital institucional.
 
-- `/src` - Código fonte da aplicação
-- `/public` - Arquivos públicos estáticos
+O foco principal esteve em:
 
-## ⚙️ Configuração Local
+Comunicação visual limpa e técnica
 
-Para rodar este projeto localmente, você precisará:
+Organização clara dos processos
 
-1. Clonar o repositório
-2. Instalar dependências: `npm install`
-3. Criar arquivo `.env` com suas variáveis de ambiente
-4. Executar: `npm run dev`
+Navegação simples e objetiva
 
-## 🔐 Variáveis de Ambiente
+Layout responsivo para diferentes dispositivos
 
-Crie um arquivo `.env` na raiz do projeto com:
+🧩 Funcionalidades
 
-```
-VITE_FORMSPREE_ID=seu_formspree_id_aqui
-```
+Página institucional da empresa
 
-## 📝 Notas
+Seção dedicada aos processos de galvanoplastia
 
-Este repositório contém apenas o código fonte (`src`) e arquivos públicos (`public`). 
-Os arquivos de configuração devem ser configurados localmente.
+Estrutura modular para fácil expansão de novos processos
+
+Layout responsivo (desktop, tablet e mobile)
+
+Footer com espaço para redes sociais e contato
+
+🛠️ Tecnologias utilizadas
+
+React — construção da interface com componentes reutilizáveis
+
+Vite — ambiente de desenvolvimento rápido e otimizado
+
+Tailwind CSS — estilização moderna, responsiva e utilitária
+
+Framer Motion — animações e transições fluidas
+
+React Router — navegação entre páginas e rotas da aplicação
+
+
+📷 Preview
+
+O site completo pode ser visualizado no link oficial:
+👉 https://www.travissportfolio.online/
+
+👩‍💻 Desenvolvimento
+
+Projeto desenvolvido por Alice Barbosa
+💼 Desenvolvedora Full-Stack / Web Developer
+
+🔗 Portfólio: https://aliceportfolio-dev.netlify.app/
+
+📈 Aprendizados
+
+Este projeto reforçou habilidades como:
+
+Comunicação com cliente real
+
+Organização de projeto profissional
+
+Construção de layouts institucionais
+
+Responsabilidade com segurança e privacidade
