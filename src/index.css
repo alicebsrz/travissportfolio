@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opcional: Efeito suave de rolagem para toda a página */
+html {
+	scroll-behavior: smooth;
+}
+
+/* Utilitários para esconder a scrollbar mas manter a função */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
